@@ -4,7 +4,9 @@ import cors from 'cors'
 const app = express()
 app.use(cors())
 app.use(express.json())
+import path from 'path';
 
+app.use(express.static('../src'));
 const products = [
   {
     id: 'p1',
