@@ -1,0 +1,13 @@
+{
+  "name": "marketplace-intermediario",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm --prefix src run dev\" \"npm --prefix server run start\"",
+    "build": "npm --prefix src run build",
+    "preview": "npm --prefix src run preview"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
