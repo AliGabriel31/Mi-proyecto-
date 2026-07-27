@@ -5,8 +5,15 @@ const app = express()
 app.use(cors())
 app.use(express.json())
 import path from 'path';
+import { fileURLToPath } from 'url';
 
-app.use(express.static('../src'));
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+// Apunta correctamente a la carpeta src desde server
+app.use(express.static(path.join(__dirname, '../src')));
+
+
 const products = [
   {
     id: 'p1',
